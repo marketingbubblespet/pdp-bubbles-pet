@@ -23,6 +23,11 @@ const ESTRATEGIAS_OUTUBRO: NovaEstrategia[] = [
 // Novembro fecha com a proposta da nova estrutura de campanhas (dezembro em diante).
 export const paginaNovembro2026 = () => renderRelatorioV3(relatorioNovembro2026, {
   meses: MESES_V3, estrutura: 'enxuta', fotosCriativos: FOTOS_CRIATIVOS, proposta: PROPOSTA_CAMPANHA_DEZ26,
+  pendencias: [
+    { texto: 'Leads qualificados por vendedor: processo definido, informados entre os dias 1 e 3 de cada mês. Falta registrar os motivos de não fechamento', dono: 'Time comercial', prazo: 'Dias 1 a 3 de cada mês' },
+    { texto: 'Registrar no CRM a data de cadastro de todo lead que fechar', dono: 'Time comercial' },
+    { texto: 'Linha Care: estratégias de venda ainda não implementadas. O projeto foi pausado com a saída da Juliana' },
+  ],
 })
 
 export const paginaOutubro2026 = () => renderRelatorioV3(relatorioOutubro2026, {

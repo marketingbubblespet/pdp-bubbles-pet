@@ -43,7 +43,7 @@ export const relatorioNovembro2026: RelatorioDistribuidor = {
           impressoes: 352,
           cliques: 38,
           leads: 0,
-          destaque: 'Segue "Qualificada (limitada)" e sem conversões. Vários títulos e imagens aparecem como limitados. As campanhas de Pesquisa seguem sem anúncios.',
+          destaque: 'Segue "Qualificada (limitada)" e sem conversões: todos os grupos de recursos estão limitados pela política "Declarações não confiáveis". As campanhas de Pesquisa seguem sem anúncios.',
         },
       ],
       impressoesPorUF: { SP: 118, RJ: 77, ES: 62, AL: 41, SE: 29, TO: 13, DF: 9, MG: 2, BA: 1 },
@@ -56,7 +56,7 @@ export const relatorioNovembro2026: RelatorioDistribuidor = {
     reunioes: null,
     novosDistribuidores: null,
   },
-  notaFunil: 'Os leads qualificados por vendedor não vieram no relatório do comercial de novembro.',
+  notaFunil: 'Os leads qualificados por vendedor são informados pelo comercial entre os dias 1 e 3 do mês seguinte.',
 
   leituraHtml: 'Novembro teve <strong>R$ 1.773,70 de investimento</strong> no Meta, 76% menos que em outubro, e <strong>88 leads</strong>. O custo por lead caiu para <strong>R$ 20,16</strong>, o menor do ano, e <strong>13,4% dos cliques viraram lead</strong> (9,85% em outubro). O volume ficou estável até o dia 22 (20 a 28 leads por semana) e caiu para 9 leads na semana de 23 a 29/11, a semana da Black November. No comercial, foram <strong>10 reuniões e nenhum novo distribuidor</strong>, contra 21 reuniões e 2 aberturas em outubro. A taxa de lead que vira reunião ficou em 11,4%, perto dos meses anteriores: a queda de reuniões acompanhou a queda de leads e a agenda do mês, que coincidiu com a Black November.',
 
@@ -104,10 +104,9 @@ export const relatorioNovembro2026: RelatorioDistribuidor = {
   planoAnterior: {
     origem: 'Plano de ação definido no relatório de outubro e o que aconteceu com cada item.',
     itens: [
-      { texto: 'Comercial: informar os leads qualificados por vendedor e registrar no CRM o motivo de quem não avança', status: 'nao-implementado', nota: 'Os leads qualificados por vendedor não vieram, e o CRM ainda registra só a etapa do lead, sem motivo de perda.' },
+      { texto: 'Comercial: informar os leads qualificados por vendedor e registrar no CRM o motivo de quem não avança', status: 'andamento', nota: 'Processo definido: os leads qualificados são informados entre os dias 1 e 3 de cada mês. Ainda falta registrar os motivos de não fechamento.' },
       { texto: 'Comercial: registrar no CRM a data de cadastro de todo lead que fechar', status: 'andamento', nota: 'Não houve fechamento em novembro para conferir.' },
-      { texto: 'Google Ads: resolver a política "Declarações não confiáveis", publicar os anúncios das campanhas de Pesquisa e trocar o recurso de WhatsApp reprovado', status: 'nao-implementado', nota: 'A PMax segue limitada e a Pesquisa, sem anúncios. O item foi incorporado à nova estrutura de campanhas, com PMax nova e Pesquisa reconstruída.' },
-      { texto: 'Linha Care: subir os anúncios da nova página de captação', status: 'nao-implementado', nota: 'Nenhuma campanha da Linha Care teve investimento em novembro.' },
+      { texto: 'Linha Care: implementar as estratégias de venda', status: 'nao-implementado', nota: 'O projeto foi pausado com a saída da Juliana.' },
     ],
   },
 

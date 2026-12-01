@@ -30,11 +30,12 @@ export const PROPOSTA_CAMPANHA_DEZ26: PropostaCampanha = {
 <div class="pp-section">
 <span class="pp-olho">O que muda</span>
 <h4 class=\"pp-h2\">De cadastro barato para lead qualificado</h4>
+<p class="pp-sub">Os estudos dessas melhorias no filtro de leads estão em desenvolvimento pelo marketing. A nova estrutura será enviada para o Ivan aprovar.</p>
 <div class="pp-cab-troca"><span>Hoje</span><span></span><span>Novo</span></div>
 <div class="pp-troca"><div class="pp-antes">Conta como lead quem declara ter R$ 10 mil</div><div class="pp-seta">→</div><div class="pp-depois">Conta como lead quem passa nas perguntas qualificatórias</div></div>
 <div class="pp-troca"><div class="pp-antes">Lojista de marketplace entra igual ao distribuidor</div><div class="pp-seta">→</div><div class="pp-depois">E-commerce é desviado: política da Bubbles desde dezembro</div></div>
 <div class="pp-troca"><div class="pp-antes">O vendedor faz a triagem por telefone</div><div class="pp-seta">→</div><div class="pp-depois">O lead chega com nota A ou B e fila ordenada</div></div>
-<div class="pp-troca"><div class="pp-antes">O lead espera o vendedor ligar</div><div class="pp-seta">→</div><div class="pp-depois">O lead agenda a reunião na hora</div></div>
+<div class="pp-troca"><div class="pp-antes">O lead espera o vendedor ligar</div><div class="pp-seta">→</div><div class="pp-depois">O lead agenda a reunião na hora (a validar com o Ivan)</div></div>
 <div class="pp-troca"><div class="pp-antes">1 anúncio com mais da metade da verba</div><div class="pp-seta">→</div><div class="pp-depois">9 conceitos, e o anúncio já diz para quem é</div></div>
 <div class="pp-troca"><div class="pp-antes">Google parado, com PMax restrita</div><div class="pp-seta">→</div><div class="pp-depois">PMax nova e Pesquisa no ar</div></div>
 <div class="pp-troca"><div class="pp-antes">Meta e Google só sabem quem se cadastrou</div><div class="pp-seta">→</div><div class="pp-depois">Meta e Google sabem quem virou reunião e cliente</div></div>
@@ -46,7 +47,7 @@ export const PROPOSTA_CAMPANHA_DEZ26: PropostaCampanha = {
 <div class="pp-passo"><h5 class="pp-h3">Anúncio</h5><p>Fala com a distribuidora que tem CNPJ e equipe de rua. Metade das peças cita o pedido inicial a partir de R$ 10 mil.</p></div>
 <div class="pp-passo"><h5 class="pp-h3">Página</h5><p>Logo no início diz para quem é e para quem não é. Sai o simulador de retorno, entram prova e perguntas frequentes.</p></div>
 <div class="pp-passo pp-novo"><span class="pp-tag-novo">Novo</span><h5 class="pp-h3">Formulário com perguntas qualificatórias</h5><p>Perfil da empresa, canal de venda, equipe e lojas atendidas, região, faixa de investimento e aceite da política sem marketplace.</p></div>
-<div class="pp-passo pp-novo"><span class="pp-tag-novo">Novo</span><h5 class="pp-h3">Agendamento</h5><p>O lead qualificado escolhe dia e horário da reunião com o vendedor da região.</p></div>
+<div class="pp-passo pp-novo"><span class="pp-tag-novo">A validar</span><h5 class="pp-h3">Agendamento</h5><p>O lead qualificado escolhe dia e horário da reunião com o vendedor da região. Etapa a validar com o Ivan.</p></div>
 <div class="pp-passo"><h5 class="pp-h3">Reunião e 1º pedido</h5><p>Margem, exclusividade e condições são apresentadas pelo vendedor, com os números da região.</p></div>
 </div>
 <div class="pp-grade pp-g3 pp-destinos">
@@ -67,6 +68,7 @@ export const PROPOSTA_CAMPANHA_DEZ26: PropostaCampanha = {
 </div>
 <p class="pp-nota">As duas otimizam para o lead qualificado. São duas campanhas, e não três, porque a Meta aprende melhor com cerca de 25 conversões por semana por campanha, e a projeção é de 9 a 16 na conta inteira. Mesmo assim a campanha Brasil vai rodar abaixo desse número: é um risco assumido.</p>
 <h5 class="pp-h3" style="margin-top:20px">9 conceitos de anúncio na largada</h5>
+<p class="pp-sub">As temáticas e os ganchos ainda estão em estudo. A lista abaixo é o ponto de partida.</p>
 <div class="pp-grade pp-g3">
 <div class="pp-criativo"><span class="pp-tipo pp-reuso">Reuso</span><div><b>Mapa do Brasil, "Estamos selecionando distribuidores"</b><small>O campeão atual, agora com a faixa de requisito</small></div></div>
 <div class="pp-criativo"><span class="pp-tipo pp-reuso">Reuso</span><div><b>"Sua distribuição precisa de mais do que um produto"</b><small>Estático com qualidade acima da média</small></div></div>
@@ -143,7 +145,7 @@ export const PROPOSTA_CAMPANHA_DEZ26: PropostaCampanha = {
 <h4 class=\"pp-h2\">Menos triagem por telefone, mais reunião</h4>
 <div class="pp-grade pp-g3">
 <div class="pp-card"><h5 class="pp-h3">O lead chega com nota</h5><p>Cada lead vem com as respostas das perguntas qualificatórias e uma nota A ou B. A fila já abre ordenada por prioridade.</p></div>
-<div class="pp-card"><h5 class="pp-h3">A reunião já vem marcada</h5><p>O lead qualificado escolhe dia e horário na página. O primeiro contato deixa de depender de ligação.</p></div>
+<div class="pp-card"><h5 class="pp-h3">A reunião já vem marcada</h5><p>O lead qualificado escolhe dia e horário na página. O primeiro contato deixa de depender de ligação. Etapa a validar com o Ivan.</p></div>
 <div class="pp-card"><h5 class="pp-h3">Uma planilha por semana</h5><p>Lead aprovado, reunião realizada e 1º pedido. É essa informação que ensina a Meta e o Google a trazer leads melhores.</p></div>
 </div>
 </div>
@@ -179,14 +181,14 @@ export const PROPOSTA_CAMPANHA_DEZ26: PropostaCampanha = {
 <ol class="pp-duvidas">
 <li data-n="13">Como os leads devem ser divididos entre os vendedores?<small>Por região, por ordem de chegada, por nota?</small></li>
 <li data-n="14">O lead pode agendar a reunião direto na agenda de vocês?<small>Com qual ferramenta e em quais horários?</small></li>
-<li data-n="15">Quem preenche a planilha semanal de etapas, e em que dia?</li>
+<li data-n="15">Quem fica responsável pelo primeiro atendimento do lead: um membro fixo da equipe, ou os leads são distribuídos entre todos?</li>
 <li data-n="16">Quais são as datas do recesso de fim de ano?</li>
 </ol>
 </div>
 <div class="pp-grupo-duvidas"><h5 class="pp-h3">Material para os anúncios</h5>
 <ol class="pp-duvidas">
 <li data-n="17">Quais distribuidores atuais topam gravar um depoimento em vídeo?</li>
-<li data-n="18">Quem do comercial grava o vídeo explicando como funciona ser distribuidor?</li>
+<li data-n="18">Podemos contar com toda a equipe comercial para gravar os vídeos explicando como funciona ser distribuidor?</li>
 </ol>
 </div>
 </div>
@@ -194,8 +196,6 @@ export const PROPOSTA_CAMPANHA_DEZ26: PropostaCampanha = {
 <span class="pp-olho">Do lado do marketing</span>
 <h4 class=\"pp-h2\">O que resolvemos antes de subir</h4>
 <div class="pp-grade pp-g2">
-<div class="pp-card"><h5 class="pp-h3">Medição conferida</h5><p>Confirmar que as conversões do Google e da Meta estão nas contas de distribuidores e registrando certo.</p></div>
-<div class="pp-card"><h5 class="pp-h3">Causa da restrição da PMax antiga</h5><p>Saber se o problema foi o texto, a imagem ou a página, para a campanha nova não repetir.</p></div>
 <div class="pp-card"><h5 class="pp-h3">Formulário e página novos no ar</h5><p>Com as perguntas qualificatórias e o agendamento da reunião.</p></div>
 <div class="pp-card"><h5 class="pp-h3">Produção validada</h5><p>Roteiros, imagens e vídeos prontos em 7 a 10 dias e enviados para o Ivan validar.</p></div>
 </div>
