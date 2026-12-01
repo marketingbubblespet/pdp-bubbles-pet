@@ -137,6 +137,12 @@ const relatorios: Array<{ tipo: 'rota' | 'gerado'; href: string; label: string; 
   },
   {
     tipo: 'rota',
+    href: '/relatorio-distribuidor-novembro26',
+    label: 'Relatório · Captação de Distribuidores · novembro 2026 (estrutura padrão)',
+    description: 'Novembro na estrutura padrão, com a proposta da nova estrutura de campanhas (dezembro em diante) no fim da seção 8.',
+  },
+  {
+    tipo: 'rota',
     href: '/relatorio-distribuidor-outubro26',
     label: 'Relatório · Captação de Distribuidores · outubro 2026 (estrutura padrão)',
     description: 'Estrutura padrão desde 27/11/26: metas no topo (6 novos e R$ 70 mil), 9 seções, navegação por mês, mapa por estado e criativos com foto. Gerada por src/lib/relatorio-distribuidor/render-v3.ts.',

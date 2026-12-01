@@ -7,6 +7,8 @@ import { renderRelatorioV3, type NovaEstrategia } from './render-v3'
 import { relatorioAgosto2026 } from './2026-08'
 import { relatorioSetembro2026v2 } from './2026-09-v2'
 import { relatorioOutubro2026 } from './2026-10'
+import { relatorioNovembro2026 } from './2026-11'
+import { PROPOSTA_CAMPANHA_DEZ26 } from './proposta-campanha-2026-12'
 import { FOTOS_CRIATIVOS, MESES_V3, estrategiasDeRegioes } from './v3'
 
 const ESTRATEGIAS_OUTUBRO: NovaEstrategia[] = [
@@ -17,6 +19,11 @@ const ESTRATEGIAS_OUTUBRO: NovaEstrategia[] = [
     itens: ['Até 45% de margem', '4 anúncios estáticos', '4 vídeos com 3 ganchos cada', 'Público amplo, Brasil', 'R$ 2 mil por mês para começar'],
   },
 ]
+
+// Novembro fecha com a proposta da nova estrutura de campanhas (dezembro em diante).
+export const paginaNovembro2026 = () => renderRelatorioV3(relatorioNovembro2026, {
+  meses: MESES_V3, estrutura: 'enxuta', fotosCriativos: FOTOS_CRIATIVOS, proposta: PROPOSTA_CAMPANHA_DEZ26,
+})
 
 export const paginaOutubro2026 = () => renderRelatorioV3(relatorioOutubro2026, {
   meses: MESES_V3, estrutura: 'enxuta', novasEstrategias: ESTRATEGIAS_OUTUBRO, fotosCriativos: FOTOS_CRIATIVOS,
@@ -35,6 +42,7 @@ export const paginaAgosto2026 = () => renderRelatorioV3(relatorioAgosto2026, {
 
 // Chave = href do mês em MESES_V3.
 const PAGINAS_V3: Record<string, () => string> = {
+  '/relatorio-distribuidor-novembro26': paginaNovembro2026,
   '/relatorio-distribuidor-outubro26': paginaOutubro2026,
   '/relatorio-distribuidor-setembro26': paginaSetembro2026,
   '/relatorio-distribuidor-agosto26': paginaAgosto2026,

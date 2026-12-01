@@ -62,6 +62,16 @@ export interface OpcoesV3 {
   // Foto de cada anúncio, pelo nome sem o sufixo de cópia ou pelo código curto ("ad35").
   // Sem foto, o cartão mostra o espaço reservado até a próxima extração.
   fotosCriativos?: Record<string, string>
+  // Proposta de campanha em bloco próprio no fim da seção 8 (só na estrutura enxuta).
+  proposta?: PropostaCampanha
+}
+
+// HTML pronto da proposta, com classes "pp-" e CSS restrito a .proposta, para não colidir
+// com o relatório. Exemplo: proposta-campanha-2026-12.ts.
+export interface PropostaCampanha {
+  titulo: string
+  html: string
+  css: string
 }
 
 const META_NOVOS_DISTRIBUIDORES = 6
@@ -541,8 +551,11 @@ function secaoProximo(rel: RelatorioDistribuidor, op: OpcoesV3): string {
   const estrategias = (op.novasEstrategias ?? []).length > 0
     ? miolo(secaoNovasEstrategias(op), 'Novas estratégias')
     : miolo(secaoRegioesFoco(rel), 'Campanhas de região foco')
+  const proposta = op.proposta
+    ? `<div class="sub-secao proposta" id="proposta"><h3 class="sub-titulo">${esc(op.proposta.titulo)}</h3>${op.proposta.html}</div>`
+    : ''
   return `<section class="bloco" id="proximo">${cabecalho('O que vem', 'Novas estratégias e próximos passos')}
-    ${estrategias}${miolo(secaoPlanoProximo(rel), esc(rel.planoProximo.titulo))}${pendencias}</section>`
+    ${estrategias}${miolo(secaoPlanoProximo(rel), esc(rel.planoProximo.titulo))}${pendencias}${proposta}</section>`
 }
 
 // --- Sumário ---
@@ -800,7 +813,7 @@ export function renderRelatorioV3(rel: RelatorioDistribuidor, op: OpcoesV3): str
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<style>${CSS}${CSS_V3}</style>
+<style>${CSS}${CSS_V3}${op.estrutura === 'enxuta' && op.proposta ? op.proposta.css : ''}</style>
 </head>
 <body>
 <header class="topo">

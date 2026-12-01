@@ -9,6 +9,7 @@ import type { MesRelatorio, NovaEstrategia } from './render-v3'
 import type { RelatorioDistribuidor } from './tipos'
 
 export const MESES_V3: MesRelatorio[] = [
+  { mes: { ano: 2026, mes: 11 }, href: '/relatorio-distribuidor-novembro26' },
   { mes: { ano: 2026, mes: 10 }, href: '/relatorio-distribuidor-outubro26' },
   { mes: { ano: 2026, mes: 9 }, href: '/relatorio-distribuidor-setembro26' },
   { mes: { ano: 2026, mes: 8 }, href: '/relatorio-distribuidor-agosto26' },
