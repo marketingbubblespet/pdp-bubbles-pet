@@ -173,6 +173,12 @@ const relatorios: Array<{ tipo: 'rota' | 'gerado'; href: string; label: string; 
   },
   {
     tipo: 'rota',
+    href: '/google-ads-distribuidor',
+    label: 'Google Ads · Captação de distribuidores · validação',
+    description: 'Construção das campanhas de Google Ads (3 de Pesquisa e 1 PMax) para validar: grupos com palavras e anúncio, recursos, PMax com imagens demonstrativas, pendências do comercial e respostas por código. Página interna, escondida do Google.',
+  },
+  {
+    tipo: 'rota',
     href: '/black-november-26',
     label: 'Black November 2026 · índice de todas as páginas',
     description: 'Planejamento, estratégias Google e Meta, todos os anúncios e as páginas de apoio num lugar só. Com senha, escondida do Google.',
